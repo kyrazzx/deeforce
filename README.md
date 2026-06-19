@@ -101,4 +101,4 @@ This project is provided for educational purposes. Respect Deezer's terms of ser
 
 ---
 
-By [@kyrazzx](https://t.me/kyrazzx)
+By [@kyrazzx](https://github.com/kyrazzx)
